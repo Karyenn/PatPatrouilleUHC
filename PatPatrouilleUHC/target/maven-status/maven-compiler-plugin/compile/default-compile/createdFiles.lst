@@ -1,0 +1,14 @@
+fr\lyssandre\megauhc\roles\Role.class
+fr\lyssandre\megauhc\managers\GameManager.class
+fr\lyssandre\megauhc\managers\ConfigManager.class
+fr\lyssandre\megauhc\teams\Team.class
+fr\lyssandre\megauhc\commands\UhcCommand.class
+fr\lyssandre\megauhc\game\GamePhase.class
+fr\lyssandre\megauhc\Main.class
+fr\lyssandre\megauhc\managers\TeamManager.class
+fr\lyssandre\megauhc\listeners\PlayerCombatListener.class
+fr\lyssandre\megauhc\timers\TimerManager.class
+fr\lyssandre\megauhc\timers\TimerManager$1.class
+fr\lyssandre\megauhc\managers\BorderManager.class
+fr\lyssandre\megauhc\managers\RoleManager.class
+fr\lyssandre\megauhc\roles\ArcherRole.class

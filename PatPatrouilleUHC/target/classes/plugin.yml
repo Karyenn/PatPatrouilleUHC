@@ -1,0 +1,35 @@
+name: MegaUHC
+version: '1.0.0'
+main: fr.lyssandre.megauhc.Main
+api-version: '1.21'
+author: Lyssandre
+description: Plugin UHC complet avec rôles, pouvoirs, teams, bordure et scoreboard.
+folia-supported: false
+
+commands:
+  uhc:
+    description: Commande principale du plugin MegaUHC.
+    usage: /uhc <start|stop|lobby|join|leave|...>
+    permission: megauhc.command.uhc
+  role:
+    description: Gère l'attribution et la consultation des rôles.
+    usage: /role <info|give|list>
+    permission: megauhc.command.role
+  team:
+    description: Gère les équipes de la partie.
+    usage: /team <create|join|leave|list>
+    permission: megauhc.command.team
+
+permissions:
+  megauhc.command.uhc:
+    description: Autorise l'utilisation de la commande /uhc.
+    default: op
+  megauhc.command.role:
+    description: Autorise l'utilisation de la commande /role.
+    default: op
+  megauhc.command.team:
+    description: Autorise l'utilisation de la commande /team.
+    default: true
+  megauhc.admin:
+    description: Accès complet à l'administration du plugin.
+    default: op

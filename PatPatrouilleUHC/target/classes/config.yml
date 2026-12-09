@@ -1,0 +1,35 @@
+# ============================================
+#  Configuration de MegaUHC
+# ============================================
+
+game:
+  min-players: 2
+  max-players: 40
+  start-countdown-seconds: 30
+  grace-period-seconds: 300      # 5 minutes de PvP désactivé au début
+  uhc-duration-minutes: 60       # Durée totale avant deathmatch forcé
+
+lobby:
+  world: world
+  # x, y, z, yaw, pitch sont définis via /uhc setlobby
+
+border:
+  initial-size: 3000
+  final-size: 100
+  shrink-start-minute: 20        # Minute à partir de laquelle la bordure commence à se réduire
+
+teams:
+  max-team-size: 2
+  friendly-fire: false
+
+roles:
+  enabled: true
+  # Nombre de joueurs recevant un rôle spécial parmi les rôles enregistrés.
+  max-special-roles: 5
+
+scoreboard:
+  title: "&6&lMEGA UHC"
+  update-interval-ticks: 20
+
+bossbar:
+  enabled: true
